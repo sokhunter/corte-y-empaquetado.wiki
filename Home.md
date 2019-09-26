@@ -26,13 +26,6 @@ Búsqueda por fuerza bruta, búsqueda combinatoria, búsqueda exhaustiva o simpl
 ## BACKTRACKING
 Backtracking es una estrategia para encontrar soluciones a problemas con restricciones. Esta estrategia consiste descartar caminos del espacio de búsqueda según las restricciones impuestas en el problema. De esta forma no es necesario recorrer todo el espacio de búsqueda optimizando el tiempo de ejecución
 
-## SEGMENT TREE
-Segment tree es una estructura de datos en forma de árbol que sirve para guardar, consultar o modificar informacion sobre intervalos o segmentos de arreglos lineales.
-
-## SEGMENT TREE 2D
-Segment tree es una estructura de datos en forma de árbol que sirve para guardar, consultar o modificar informacion sobre intervalos o segmentos de arreglos bidimencionales.
-
-
 # 4. COMPLEJIDAD
 
 # 5. CONCLUSIONES
