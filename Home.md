@@ -6,8 +6,11 @@ Estas industrias cortan día a día telas para confeccionar las distintas demand
 # 2. OBJETIVOS
 
 -Realizar Cortes
+
 -Optimizar Cortes
+
 -Realizar Empaquetamiento
+
 -Optimizar Empaquetamiento
 
 
