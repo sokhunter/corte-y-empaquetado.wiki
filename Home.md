@@ -26,6 +26,30 @@ Búsqueda por fuerza bruta, búsqueda combinatoria, búsqueda exhaustiva o simpl
 ## BACKTRACKING
 Backtracking es una estrategia para encontrar soluciones a problemas con restricciones. Esta estrategia consiste descartar caminos del espacio de búsqueda según las restricciones impuestas en el problema. De esta forma no es necesario recorrer todo el espacio de búsqueda optimizando el tiempo de ejecución
 
+## MÁSCARA DE BITS
+La máscara en informática es el conjunto de datos que, junto con una operación permiten extraer ciertos datos almacenados en el conjunto. El tipo de máscara más frecuente es la llamada máscara de bits (bitmask). Mediante la máscara de bits se puede obtener todas las posibles combinaciones según el estado (si, no) de un conjunto de elementos.
+
 # 4. COMPLEJIDAD
+Para el desarrollo de la solución al problema de empaquetado 2D (reducir el desperdicio) se siguieron los siguientes pasos:
+### 1. Generar una máscara de bits para todos todas las piezas.
+Donde:
+0: no rotado
+1: rotado 90°
+
+mask: (i = 0; i < 2^n; i ++)
+Para n = 3
+mask:           0   1   2   3   4   5   6   7
+mask_binario:  000 001 010 011 100 101 110 111  : 2^n
+De esta forma si la cantidad de piezas es n se generará una máscara de 2^n posibles subconjuntos diferentes
+
+### 2. Para cada posible combinación de rotaciones generar una combinación de orden de piezas
+order: 123 -> 132 -> 213 -> 231 -> 312 -> 321 : n!
+De esta manera se generarán n! posibilidades para cada subconjunto generado
+
+### 3. Para cada posible solución generada en el paso 2 se determinará el desperdicio que genera
+Se representará la notación asintótica (Big-O) de este calculo como O(desp())
+
+### 4. Finalmente la complejidad obtenida es:
+## (2^n)*n!*O(desp())
 
 # 5. CONCLUSIONES
