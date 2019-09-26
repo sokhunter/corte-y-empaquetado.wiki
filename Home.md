@@ -1,4 +1,6 @@
 # 1. INTRODUCCIÓN
+ Una de los más claros problemas que tienen las industrias es sobre los cortes y empaquetamiento, esto se puede apreciar claramente en las industrias textiles. Este es un sector industrial dedicada a la producción de fibras y productos relacionados con la confección de ropa.
+Estas industrias cortan día a día telas para confeccionar las distintas demandas de sus clientes, es por eso que se requiere optimizar dichos cortes para que no exista un desperdicio de tela para una mayor producción, asimismo al momento de empaquetar se necesita agruparlas de maneras adecuadas para no desperdiciar dichos cortes.
 
 # 2. OBJETIVOS
 
