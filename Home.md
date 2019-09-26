@@ -11,7 +11,7 @@ Estas industrias cortan día a día telas para confeccionar las distintas demand
 
 * Realizar Empaquetamiento
 
--Optimizar Empaquetamiento
+* Optimizar Empaquetamiento
 
 
 # 3. MARCO TEÓRICO
