@@ -46,10 +46,15 @@ De esta forma si la cantidad de piezas es n se generará una máscara de 2^n pos
 order: 123 -> 132 -> 213 -> 231 -> 312 -> 321 : n!
 De esta manera se generarán n! posibilidades para cada subconjunto generado
 
-### 3. Para cada posible solución generada en el paso 2 se determinará el desperdicio que genera
-Se representará la notación asintótica (Big-O) de este calculo como O(desp())
+### 3. Para cada posible solución generada en el paso 2 se determinará el desperdicio que genera, para ello se recorrerá la totalidad de plancha acomodando las piezas hacia la parte inferior izquierda priorizando el movimiento horizontal sobre el vertical, lo cual se recorrerá todo el largo y ancho de la plancha.
+Para cada posición generada se verificará si es una posición válida, para lo cual se probará para cada pieza colocada si existe una colision.
+De esta manera se generará una complejidad de O((h+w)*n^2)
 
 ### 4. Finalmente la complejidad obtenida es:
-## (2^n)*n!*O(desp())
+## (2^n)*n!*((h+w)*n^2)
 
 # 5. CONCLUSIONES
+Los tiempos asintóticos presentados se corresponden a servidores estandarizados con software y hardware potente
+Para el desarrollo del mismo algoritmo ejecutado en una computadora estándar el tiempo es proporcional a 15 veces el tiempo ideal.
+
+
