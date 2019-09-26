@@ -5,14 +5,9 @@ Estas industrias cortan día a día telas para confeccionar las distintas demand
 
 # 2. OBJETIVOS
 
-* Realizar Cortes
-
-* Optimizar Cortes
-
-* Realizar Empaquetamiento
-
-* Optimizar Empaquetamiento
-
+* Desarrollar soluciones completas al problema de corte y empaquetado en 2D.
+* Utilizar estrategias que implementen total o parcialmente el espacio de búsqueda (fuerza bruta, backtraking)
+* Analizar la complejidad de la solución propuesta
 
 # 3. MARCO TEÓRICO
 Para la resolución del problema de corte y empaquetamiento rectangular bidimencional se utilizará tres estrategias: Fuerza bruta, Backtracking y Segment tree
