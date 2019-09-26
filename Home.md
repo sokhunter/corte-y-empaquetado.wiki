@@ -5,6 +5,12 @@ Estas industrias cortan día a día telas para confeccionar las distintas demand
 
 # 2. OBJETIVOS
 
+-Realizar Cortes
+-Optimizar Cortes
+-Realizar Empaquetamiento
+-Optimizar Empaquetamiento
+
+
 # 3. MARCO TEÓRICO
 Para la resolución del problema de corte y empaquetamiento rectangular bidimencional se utilizará tres estrategias: Fuerza bruta, Backtracking y Segment tree
 
